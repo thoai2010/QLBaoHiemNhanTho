@@ -1,0 +1,311 @@
+﻿@{
+    ViewBag.Title = "Trang chủ - QL Bảo Hiểm Nhân Thọ";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+<style>
+    /* ====== SLIDER ====== */
+    .hero-slider {
+        position: relative;
+        width: 100%;
+        height: 90vh;
+        overflow: hidden;
+    }
+
+    .hero-slide {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-size: cover;
+        background-position: center;
+        opacity: 0;
+        transition: opacity 1s ease-in-out;
+    }
+
+        .hero-slide.active {
+            opacity: 1;
+            z-index: 2;
+        }
+
+    /* Overlay text */
+    .hero-text {
+        position: absolute;
+        top: 50%;
+        left: 10%;
+        transform: translateY(-50%);
+        color: #fff;
+        max-width: 500px;
+    }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            font-weight: bold;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+        }
+
+    .hero-btn {
+        background-color: #f9c846; /* vàng Bảo Việt */
+        color: #000;
+        font-weight: bold;
+        padding: 12px 30px;
+        border-radius: 30px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+
+        .hero-btn:hover {
+            background-color: #ffdd55;
+            transform: scale(1.05);
+        }
+
+    /* Arrow navigation */
+    .slider-arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 2rem;
+        color: #fff;
+        background-color: rgba(0,0,0,0.3);
+        border-radius: 50%;
+        width: 45px;
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: background 0.3s;
+        z-index: 10;
+    }
+
+        .slider-arrow:hover {
+            background-color: rgba(0,0,0,0.6);
+        }
+
+    .arrow-left {
+        left: 25px;
+    }
+
+    .arrow-right {
+        right: 25px;
+    }
+
+    /* ====== CONTENT SECTIONS ====== */
+    .info-section {
+        text-align: center;
+        padding: 80px 20px;
+        background-color: #f7f9fc;
+    }
+
+        .info-section h2 {
+            color: #003366;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+    .service-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-top: 30px;
+    }
+
+    .service-card {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 25px;
+        width: 300px;
+        transition: transform 0.3s;
+    }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card i {
+            font-size: 40px;
+            color: #f9c846;
+            margin-bottom: 15px;
+        }
+</style>
+
+<div class="hero-slider">
+    <div class="hero-slide active" style="background-image: url('/Content/Images/insurance1.jpg');">
+        <div class="hero-text">
+            <h1>Bảo vệ gia đình bạn</h1>
+            <p>Giải pháp tài chính an tâm cho tương lai – tận hưởng cuộc sống hạnh phúc.</p>
+            <a href="#" class="hero-btn">Tìm hiểu thêm</a>
+        </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('/Content/Images/insurance2.jpg');">
+        <div class="hero-text">
+            <h1>Đầu tư thông minh</h1>
+            <p>Kết hợp bảo vệ và sinh lời với các gói bảo hiểm nhân thọ linh hoạt.</p>
+            <a href="#" class="hero-btn">Xem chi tiết</a>
+        </div>
+    </div>
+    <div class="hero-slide" style="background-image: url('/Content/Images/insurance3.jpg');">
+        <div class="hero-text">
+            <h1>Đồng hành cùng bạn</h1>
+            <p>Chúng tôi luôn ở bên, giúp bạn an tâm trước mọi rủi ro cuộc sống.</p>
+            <a href="#" class="hero-btn">Liên hệ ngay</a>
+        </div>
+    </div>
+
+    <!-- Navigation Arrows -->
+    <div class="slider-arrow arrow-left"><i class="fas fa-chevron-left"></i></div>
+    <div class="slider-arrow arrow-right"><i class="fas fa-chevron-right"></i></div>
+</div>
+
+<!-- ====== Giới thiệu & dịch vụ ====== -->
+<div class="info-section">
+    <h2>Vì sao chọn chúng tôi?</h2>
+    <p>Chúng tôi mang đến giải pháp bảo hiểm nhân thọ toàn diện, giúp khách hàng an tâm và vững bước tương lai.</p>
+
+    <div class="service-container">
+        <div class="service-card">
+            <i class="fas fa-heartbeat"></i>
+            <h4>Bảo vệ sức khỏe</h4>
+            <p>Đảm bảo tài chính khi gặp rủi ro sức khỏe, để bạn an tâm chăm sóc gia đình.</p>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-piggy-bank"></i>
+            <h4>Tiết kiệm & đầu tư</h4>
+            <p>Tích lũy linh hoạt, giúp bạn đạt được mục tiêu tài chính dài hạn.</p>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-user-shield"></i>
+            <h4>Bảo vệ tương lai</h4>
+            <p>Đồng hành cùng bạn trên hành trình xây dựng tương lai vững chắc.</p>
+        </div>
+    </div>
+</div>
+
+<!-- ====== Lợi ích khi tham gia ====== -->
+<div class="info-section" style="background-color: #fff;">
+    <h2>Lợi ích khi tham gia bảo hiểm nhân thọ</h2>
+    <div class="service-container">
+        <div class="service-card">
+            <i class="fas fa-hand-holding-heart"></i>
+            <h4>Bảo vệ toàn diện</h4>
+            <p>Chi trả quyền lợi khi ốm đau, tai nạn, tử vong hoặc thương tật vĩnh viễn.</p>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-chart-line"></i>
+            <h4>Tích lũy & đầu tư</h4>
+            <p>Lãi suất ổn định, an toàn hơn gửi ngân hàng, giúp bạn an tâm tương lai.</p>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-users"></i>
+            <h4>Bảo vệ cả gia đình</h4>
+            <p>Chỉ với một hợp đồng, bạn có thể bảo vệ người thân yêu của mình.</p>
+        </div>
+    </div>
+</div>
+
+<!-- ====== Tin tức & sự kiện ====== -->
+<div class="info-section" style="background-color: #f9fafb;">
+    <h2>Tin tức & sự kiện nổi bật</h2>
+    <div class="service-container">
+        <div class="service-card">
+            <img src="/Content/Images/news1.jpg" width="100%" style="border-radius: 8px; margin-bottom: 15px;" />
+            <h4>Bảo Việt ra mắt gói bảo hiểm “Gia đình vững vàng”</h4>
+            <p>Chương trình mới giúp khách hàng an tâm hơn trong cuộc sống hiện đại.</p>
+            <a href="#" class="hero-btn">Đọc thêm</a>
+        </div>
+        <div class="service-card">
+            <img src="/Content/Images/news2.jpg" width="100%" style="border-radius: 8px; margin-bottom: 15px;" />
+            <h4>Sun Life khai trương văn phòng mới tại Đà Nẵng</h4>
+            <p>Không gian giao dịch hiện đại, thân thiện, hỗ trợ khách hàng tốt hơn.</p>
+            <a href="#" class="hero-btn">Đọc thêm</a>
+        </div>
+        <div class="service-card">
+            <img src="/Content/Images/news3.jpg" width="100%" style="border-radius: 8px; margin-bottom: 15px;" />
+            <h4>Dai-ichi Life đạt danh hiệu “Doanh nghiệp bền vững 2025”</h4>
+            <p>Khẳng định cam kết lâu dài với khách hàng và cộng đồng Việt Nam.</p>
+            <a href="#" class="hero-btn">Đọc thêm</a>
+        </div>
+    </div>
+</div>
+
+<!-- ====== Khách hàng nói gì ====== -->
+<div class="info-section" style="background-color: #fff;">
+    <h2>Cảm nhận từ khách hàng</h2>
+    <div class="service-container">
+        <div class="service-card">
+            <i class="fas fa-quote-left" style="color:#003366;font-size:22px;"></i>
+            <p>"Tôi rất hài lòng với dịch vụ tư vấn tận tâm và quyền lợi rõ ràng của QL Bảo Hiểm Nhân Thọ."</p>
+            <strong>- Nguyễn Thị Hòa (TP.HCM)</strong>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-quote-left" style="color:#003366;font-size:22px;"></i>
+            <p>"Nhờ tham gia gói bảo hiểm tích lũy, tôi đã có quỹ học tập ổn định cho con."</p>
+            <strong>- Trần Văn Bình (Đà Nẵng)</strong>
+        </div>
+        <div class="service-card">
+            <i class="fas fa-quote-left" style="color:#003366;font-size:22px;"></i>
+            <p>"Uy tín, minh bạch và đáng tin cậy — tôi luôn giới thiệu cho người thân."</p>
+            <strong>- Lê Minh Tuấn (Hà Nội)</strong>
+        </div>
+    </div>
+</div>
+
+<!-- ====== Đối tác (giữ nguyên nhưng thêm tiêu đề phụ) ====== -->
+<div class="py-5 text-center" style="background-color: #f7f9fc;">
+    <div class="container">
+        <h2 class="fw-bold text-primary mb-4">Đối tác đồng hành cùng chúng tôi</h2>
+        <p class="mb-4">Chúng tôi tự hào hợp tác với những thương hiệu hàng đầu trong ngành tài chính & bảo hiểm.</p>
+        <div class="d-flex justify-content-center align-items-center flex-wrap gap-4">
+            <img src="@Url.Content("~/Content/Images/logo-baoviet.jpg")" width="130" />
+            <img src="@Url.Content("~/Content/Images/logo-sunlife.png")" width="130" />
+            <img src="@Url.Content("~/Content/Images/logo-pvi.png")" width="130" />
+            <img src="@Url.Content("~/Content/Images/logo-daiichi.jpg")" width="130" />
+        </div>
+    </div>
+</div>
+
+<!-- ====== Liên hệ nhanh ====== -->
+<div class="info-section" style="background-color: #003366; color:white;">
+    <h2>Liên hệ tư vấn miễn phí</h2>
+    <p>Hãy để chúng tôi giúp bạn lựa chọn giải pháp bảo hiểm phù hợp nhất.</p>
+    <a href="/Contact" class="hero-btn" style="background-color:#f9c846;">Đăng ký tư vấn</a>
+</div>
+
+<script>
+    // ====== SLIDER LOGIC ======
+    const slides = document.querySelectorAll('.hero-slide');
+    const prev = document.querySelector('.arrow-left');
+    const next = document.querySelector('.arrow-right');
+    let index = 0;
+
+    function showSlide(i) {
+        slides.forEach((s, idx) => s.classList.toggle('active', idx === i));
+    }
+
+    prev.addEventListener('click', () => {
+        index = (index - 1 + slides.length) % slides.length;
+        showSlide(index);
+    });
+
+    next.addEventListener('click', () => {
+        index = (index + 1) % slides.length;
+        showSlide(index);
+    });
+
+    // Tự động chuyển ảnh mỗi 5s
+    setInterval(() => {
+        index = (index + 1) % slides.length;
+        showSlide(index);
+    }, 5000);
+</script>

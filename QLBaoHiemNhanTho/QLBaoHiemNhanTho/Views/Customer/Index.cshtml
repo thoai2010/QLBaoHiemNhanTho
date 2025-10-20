@@ -1,0 +1,23 @@
+﻿@model IEnumerable<QLBaoHiemNhanTho.Models.Customer>
+
+<h2>Danh sách khách hàng bảo hiểm nhân thọ</h2>
+
+<table class="table table-bordered table-striped">
+    <tr>
+        <th>Mã KH</th>
+        <th>Họ tên</th>
+        <th>Giới tính</th>
+        <th>Số điện thoại</th>
+        <th>Trạng thái</th>
+    </tr>
+    @foreach (var c in Model)
+    {
+        <tr>
+            <td>@c.MaKhachHang</td>
+            <td>@c.HoTen</td>
+            <td>@c.GioiTinh</td>
+            <td>@c.SoDienThoai</td>
+            <td>@c.TrangThai</td>
+        </tr>
+    }
+</table>

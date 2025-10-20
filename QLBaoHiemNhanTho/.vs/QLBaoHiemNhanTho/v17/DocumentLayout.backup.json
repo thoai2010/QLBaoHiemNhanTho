@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NoSQL\\QLBaoHiemNhanTho\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|d:\\nosql\\qlbaohiemnhantho\\qlbaohiemnhantho\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\models\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\models\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\models\\boithuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\models\\boithuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\models\\lichsutrangthai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\models\\lichsutrangthai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\models\\thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\models\\thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\models\\nguoithuhuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\models\\nguoithuhuong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\models\\daily.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\models\\daily.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\models\\hopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\models\\hopdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|D:\\NoSQL\\QLBaoHiemNhanTho\\qlbaohiemnhantho\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7867E87C-8652-4B7C-B828-5B18ECED7603}|QLBaoHiemNhanTho\\QLBaoHiemNhanTho.csproj|solutionrelative:qlbaohiemnhantho\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwCgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T13:52:21.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:51:37.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAkwHMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:50:28.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Models\\AppUser.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\AppUser.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:49:22.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LichSuTrangThai.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\LichSuTrangThai.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Models\\LichSuTrangThai.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\LichSuTrangThai.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Models\\LichSuTrangThai.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:34:20.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BoiThuong.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\BoiThuong.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Models\\BoiThuong.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\BoiThuong.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Models\\BoiThuong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:34:09.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T13:52:45.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ThanhToan.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\ThanhToan.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Models\\ThanhToan.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\ThanhToan.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Models\\ThanhToan.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:33:55.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NguoiThuHuong.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\NguoiThuHuong.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Models\\NguoiThuHuong.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\NguoiThuHuong.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Models\\NguoiThuHuong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:33:42.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DaiLy.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\DaiLy.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Models\\DaiLy.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\DaiLy.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Models\\DaiLy.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:33:28.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Models\\SanPham.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\SanPham.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Models\\SanPham.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:33:13.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MongoDbContext.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\MongoDbContext.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Models\\MongoDbContext.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\MongoDbContext.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Models\\MongoDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:55:09.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HopDong.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\HopDong.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Models\\HopDong.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\HopDong.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Models\\HopDong.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T13:32:58.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-20T12:57:24.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:56:37.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "QLBaoHiemNhanTho\\Models\\Customer.cs",
+              "ToolTip": "D:\\NoSQL\\QLBaoHiemNhanTho\\QLBaoHiemNhanTho\\Models\\Customer.cs",
+              "RelativeToolTip": "QLBaoHiemNhanTho\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T12:55:46.187Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

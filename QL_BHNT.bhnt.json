@@ -1,0 +1,1489 @@
+[
+  {
+    "_id": "KH001",
+    "MaKhachHang": "KH001",
+    "HoTen": "Trương Minh Thoại",
+    "NgaySinh": "1985-03-10",
+    "GioiTinh": "Nam",
+    "CMND_CCCD": "123456789",
+    "SoDienThoai": "0909123456",
+    "Email": "tmt@example.com",
+    "DiaChi": "123 Nguyễn Trãi, Hà Nội",
+    "NgheNghiep": "Kinh doanh",
+    "TinhTrangHonNhan": "Đã kết hôn",
+    "NgayThamGia": "2023-05-01",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD001",
+        "SanPham": {
+          "MaSanPham": "SP001",
+          "TenSanPham": "An Tâm Trọn Đời",
+          "MoTa": "Bảo vệ trọn đời, tích lũy dài hạn.",
+          "SoTienBaoHiem": 500000000,
+          "TyLePhi": 5.5,
+          "ThoiHan": "20 năm",
+          "LoaiSanPham": "Trọn đời",
+          "DieuKhoan": "Chi trả khi tử vong hoặc đáo hạn"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "Hà Nội",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2023-05-15",
+        "NgayKetThuc": "2043-05-15",
+        "TrangThai": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 15000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "Khách hàng ưu tiên",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH001",
+            "HoTen": "Hồ Hữu Nhân",
+            "QuanHe": "Vợ",
+            "NgaySinh": "1987-08-20",
+            "SoDienThoai": "0909988777",
+            "CMND_CCCD": "987654321",
+            "TyLeHuong": 70
+          },
+          {
+            "MaThuHuong": "TH002",
+            "HoTen": "Trương Quỳnh Mai",
+            "QuanHe": "Con",
+            "NgaySinh": "2010-09-15",
+            "SoDienThoai": null,
+            "CMND_CCCD": null,
+            "TyLeHuong": 30
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT001",
+            "NgayThanhToan": "2023-05-15",
+            "SoTien": 15000000,
+            "PhuongThuc": "Chuyển khoản",
+            "TrangThai": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL12345"
+          },
+          {
+            "MaThanhToan": "TT002",
+            "NgayThanhToan": "2024-05-15",
+            "SoTien": 15000000,
+            "PhuongThuc": "Chuyển khoản",
+            "TrangThai": "Đang chờ",
+            "KyThanhToan": "Kỳ 2",
+            "SoBienLai": "BL12346"
+          }
+        ],
+        "BoiThuongs": [
+          {
+            "MaBoiThuong": "BT001",
+            "NgayYeuCau": "2024-02-10",
+            "Loai": "Tai nạn",
+            "SoTienYeuCau": 20000000,
+            "TrangThai": "Đang xử lý",
+            "NgayGiaiQuyet": null,
+            "SoTienChiTraThucTe": null,
+            "GhiChu": "Đang chờ duyệt"
+          }
+        ],
+        "LichSuTrangThai": [
+          {
+            "TrangThai": "Tạo mới",
+            "Ngay": "2023-05-01"
+          },
+          {
+            "TrangThai": "Hiệu lực",
+            "Ngay": "2023-05-15"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "KH002",
+    "MaKhachHang": "KH002",
+    "HoTen": "Nguyễn Hoàng Phúc",
+    "NgaySinh": "1990-06-20",
+    "GioiTinh": "Nam",
+    "CMND_CCCD": "189654321",
+    "SoDienThoai": "0912567891",
+    "Email": "nhphuc@example.com",
+    "DiaChi": "45 Lý Thường Kiệt, TP.HCM",
+    "NgheNghiep": "Kỹ sư xây dựng",
+    "TinhTrangHonNhan": "Đã kết hôn",
+    "NgayThamGia": "2024-01-10",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD002",
+        "SanPham": {
+          "MaSanPham": "SP002",
+          "TenSanPham": "Phúc Lộc Toàn Gia",
+          "MoTa": "Bảo vệ trong thời gian nhất định, chi trả rủi ro tử vong hoặc thương tật.",
+          "SoTienBaoHiem": 800000000,
+          "TyLePhi": 6.2,
+          "ThoiHan": "25 năm",
+          "LoaiSanPham": "Có thời hạn",
+          "DieuKhoan": "Chi trả linh hoạt cho từng thành viên trong gia đình"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "TP.HCM",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2024-02-01",
+        "NgayKetThuc": "2049-02-01",
+        "TrangThai": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 20000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "Gói gia đình 4 người",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH003",
+            "HoTen": "Lê Thị Lan",
+            "QuanHe": "Vợ",
+            "NgaySinh": "1992-12-05",
+            "SoDienThoai": "0908899123",
+            "CMND_CCCD": "198765432",
+            "TyLeHuong": 60
+          },
+          {
+            "MaThuHuong": "TH004",
+            "HoTen": "Nguyễn Hoàng Bảo",
+            "QuanHe": "Con",
+            "NgaySinh": "2015-10-20",
+            "SoDienThoai": null,
+            "CMND_CCCD": null,
+            "TyLeHuong": 40
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT003",
+            "NgayThanhToan": "2024-02-01",
+            "SoTien": 20000000,
+            "PhuongThuc": "Chuyển khoản",
+            "TrangThai": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL22345"
+          }
+        ],
+        "BoiThuongs": [],
+        "LichSuTrangThai": [
+          {
+            "TrangThai": "Tạo mới",
+            "Ngay": "2024-01-10"
+          },
+          {
+            "TrangThai": "Hiệu lực",
+            "Ngay": "2024-02-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "KH003",
+    "MaKhachHang": "KH003",
+    "HoTen": "Phạm Thị Mai Anh",
+    "NgaySinh": "1988-09-12",
+    "GioiTinh": "Nữ",
+    "CMND_CCCD": "198723654",
+    "SoDienThoai": "0988234567",
+    "Email": "ptmaianh@example.com",
+    "DiaChi": "27 Hai Bà Trưng, Đà Nẵng",
+    "NgheNghiep": "Giáo viên",
+    "TinhTrangHonNhan": "Đã kết hôn",
+    "NgayThamGia": "2024-03-20",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD003",
+        "SanPham": {
+          "MaSanPham": "SP003",
+          "TenSanPham": "Tích Lũy An Khang",
+          "MoTa": "Kết hợp bảo vệ và tiết kiệm dài hạn, có giá trị đáo hạn.",
+          "SoTienBaoHiem": 600000000,
+          "TyLePhi": 5.8,
+          "ThoiHan": "20 năm",
+          "LoaiSanPham": "Tích lũy",
+          "DieuKhoan": "Hỗ trợ tài chính dài hạn và quyền lợi bảo vệ sức khỏe"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "Đà Nẵng",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2024-04-01",
+        "NgayKetThuc": "2044-04-01",
+        "TrangThai": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 18000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "Hợp đồng tiết kiệm dài hạn",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH005",
+            "HoTen": "Nguyễn Văn Minh",
+            "QuanHe": "Chồng",
+            "NgaySinh": "1986-05-10",
+            "SoDienThoai": "0909099090",
+            "CMND_CCCD": "123999888",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT004",
+            "NgayThanhToan": "2024-04-01",
+            "SoTien": 18000000,
+            "PhuongThuc": "Chuyển khoản",
+            "TrangThai": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL32345"
+          }
+        ],
+        "BoiThuongs": [],
+        "LichSuTrangThai": [
+          {
+            "TrangThai": "Tạo mới",
+            "Ngay": "2024-03-20"
+          },
+          {
+            "TrangThai": "Hiệu lực",
+            "Ngay": "2024-04-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "KH004",
+    "MaKhachHang": "KH004",
+    "HoTen": "Lê Quốc Dũng",
+    "NgaySinh": "1982-11-05",
+    "GioiTinh": "Nam",
+    "CMND_CCCD": "189223311",
+    "SoDienThoai": "0911223344",
+    "Email": "lqdung@example.com",
+    "DiaChi": "10 Trần Phú, Hải Phòng",
+    "NgheNghiep": "Nhân viên ngân hàng",
+    "TinhTrangHonNhan": "Đã kết hôn",
+    "NgayThamGia": "2024-05-12",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD004",
+        "SanPham": {
+          "MaSanPham": "SP004",
+          "TenSanPham": "Bảo Toàn Hạnh Phúc",
+          "MoTa": "Đảm bảo an toàn tài chính cho người thân trong trường hợp người trụ cột gặp rủi ro.",
+          "SoTienBaoHiem": 700000000,
+          "TyLePhi": 6,
+          "ThoiHan": "22 năm",
+          "LoaiSanPham": "Nhân thọ",
+          "DieuKhoan": "Chi trả khi người được bảo hiểm gặp rủi ro, đồng thời có quyền lợi đáo hạn hấp dẫn"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "Hải Phòng",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2024-05-20",
+        "NgayKetThuc": "2046-05-20",
+        "TrangThai": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 19000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "Khách hàng doanh nghiệp",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH006",
+            "HoTen": "Lê Thị Hương",
+            "QuanHe": "Vợ",
+            "NgaySinh": "1985-01-14",
+            "SoDienThoai": "0919988776",
+            "CMND_CCCD": "189567234",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT005",
+            "NgayThanhToan": "2024-05-20",
+            "SoTien": 19000000,
+            "PhuongThuc": "Chuyển khoản",
+            "TrangThai": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL42345"
+          }
+        ],
+        "BoiThuongs": [],
+        "LichSuTrangThai": [
+          {
+            "TrangThai": "Tạo mới",
+            "Ngay": "2024-05-12"
+          },
+          {
+            "TrangThai": "Hiệu lực",
+            "Ngay": "2024-05-20"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "KH005",
+    "MaKhachHang": "KH005",
+    "HoTen": "Đặng Văn Long",
+    "NgaySinh": "1991-04-25",
+    "GioiTinh": "Nam",
+    "CMND_CCCD": "201234567",
+    "SoDienThoai": "0909988776",
+    "Email": "dvlong@example.com",
+    "DiaChi": "65 Nguyễn Huệ, TP.HCM",
+    "NgheNghiep": "Bác sĩ",
+    "TinhTrangHonNhan": "Đã kết hôn",
+    "NgayThamGia": "2024-08-05",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD005",
+        "SanPham": {
+          "MaSanPham": "SP005",
+          "TenSanPham": "An Gia Hưng Thịnh",
+          "MoTa": "Giải pháp bảo vệ sức khỏe và tài chính toàn diện cho cả gia đình.",
+          "SoTienBaoHiem": 900000000,
+          "TyLePhi": 6.5,
+          "ThoiHan": "20 năm",
+          "LoaiSanPham": "Nhân thọ",
+          "DieuKhoan": "Hỗ trợ viện phí, phẫu thuật và trợ cấp thu nhập khi nằm viện"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "TP.HCM",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2024-08-10",
+        "NgayKetThuc": "2044-08-10",
+        "TrangThai": "Hiệu lực",
+        "KyHanDongPhi": "Hàng quý",
+        "SoTienDongPhi": 5000000,
+        "PhuongThucDongPhi": "Tiền mặt",
+        "GhiChu": "Khách hàng tham gia gói sức khỏe cao cấp",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH007",
+            "HoTen": "Trần Thị Hạnh",
+            "QuanHe": "Vợ",
+            "NgaySinh": "1993-02-10",
+            "SoDienThoai": "0911999888",
+            "CMND_CCCD": "201987654",
+            "TyLeHuong": 80
+          },
+          {
+            "MaThuHuong": "TH008",
+            "HoTen": "Đặng Minh Khang",
+            "QuanHe": "Con",
+            "NgaySinh": "2018-05-15",
+            "SoDienThoai": null,
+            "CMND_CCCD": null,
+            "TyLeHuong": 20
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT006",
+            "NgayThanhToan": "2024-08-10",
+            "SoTien": 5000000,
+            "PhuongThuc": "Tiền mặt",
+            "TrangThai": "Đã thanh toán",
+            "KyThanhToan": "Quý 1",
+            "SoBienLai": "BL52345"
+          }
+        ],
+        "BoiThuongs": [
+          {
+            "MaBoiThuong": "BT002",
+            "NgayYeuCau": "2025-02-12",
+            "Loai": "Nằm viện do bệnh",
+            "SoTienYeuCau": 3000000,
+            "TrangThai": "Đã chi trả",
+            "NgayGiaiQuyet": "2025-03-01",
+            "SoTienChiTraThucTe": 3000000,
+            "GhiChu": "Hỗ trợ viện phí 3 ngày"
+          }
+        ],
+        "LichSuTrangThai": [
+          {
+            "TrangThai": "Tạo mới",
+            "Ngay": "2024-08-05"
+          },
+          {
+            "TrangThai": "Hiệu lực",
+            "Ngay": "2024-08-10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "KH006",
+    "MaKhachHang": "KH006",
+    "HoTen": "Trần Ngọc Quý",
+    "NgaySinh": "1978-12-15",
+    "GioiTinh": "Nam",
+    "CMND_CCCD": "208776543",
+    "SoDienThoai": "0933445566",
+    "Email": "tnquy@example.com",
+    "DiaChi": "22 Hùng Vương, Cần Thơ",
+    "NgheNghiep": "Doanh nhân",
+    "TinhTrangHonNhan": "Đã kết hôn",
+    "NgayThamGia": "2024-10-01",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD006",
+        "SanPham": {
+          "MaSanPham": "SP006",
+          "TenSanPham": "Phú Quý Trọn Đời",
+          "MoTa": "Vừa bảo vệ, vừa đầu tư sinh lời theo quỹ.",
+          "SoTienBaoHiem": 1200000000,
+          "TyLePhi": 7,
+          "ThoiHan": "30 năm",
+          "LoaiSanPham": "Liên kết đầu tư",
+          "DieuKhoan": "Tài khoản đầu tư sinh lời theo thị trường, gia tăng giá trị hợp đồng"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "Cần Thơ",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2024-10-10",
+        "NgayKetThuc": "2054-10-10",
+        "TrangThai": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 30000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "Gói đầu tư tích lũy dài hạn",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH009",
+            "HoTen": "Trần Bích Ngọc",
+            "QuanHe": "Vợ",
+            "NgaySinh": "1980-04-02",
+            "SoDienThoai": "0938776655",
+            "CMND_CCCD": "203445566",
+            "TyLeHuong": 70
+          },
+          {
+            "MaThuHuong": "TH010",
+            "HoTen": "Trần Hoàng Phúc",
+            "QuanHe": "Con",
+            "NgaySinh": "2008-03-25",
+            "SoDienThoai": null,
+            "CMND_CCCD": null,
+            "TyLeHuong": 30
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT007",
+            "NgayThanhToan": "2024-10-10",
+            "SoTien": 30000000,
+            "PhuongThuc": "Chuyển khoản",
+            "TrangThai": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL62345"
+          }
+        ],
+        "BoiThuongs": [],
+        "LichSuTrangThai": [
+          {
+            "TrangThai": "Tạo mới",
+            "Ngay": "2024-10-01"
+          },
+          {
+            "TrangThai": "Hiệu lực",
+            "Ngay": "2024-10-10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "KH007",
+    "MaKhachHang": "KH007",
+    "HoTen": "Võ Thị Thu Hằng",
+    "NgaySinh": "1994-01-18",
+    "GioiTinh": "Nữ",
+    "CMND_CCCD": "204556789",
+    "SoDienThoai": "0908123456",
+    "Email": "vtthang@example.com",
+    "DiaChi": "89 Lê Lợi, Huế",
+    "NgheNghiep": "Nhân viên văn phòng",
+    "TinhTrangHonNhan": "Độc thân",
+    "NgayThamGia": "2024-11-12",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD007",
+        "SanPham": {
+          "MaSanPham": "SP007",
+          "TenSanPham": "Thịnh Vượng Tương Lai",
+          "MoTa": "Hướng đến mục tiêu tích lũy tài chính để đảm bảo tương lai cho con cái.",
+          "SoTienBaoHiem": 500000000,
+          "TyLePhi": 5,
+          "ThoiHan": "18 năm",
+          "LoaiSanPham": "Nhân thọ",
+          "DieuKhoan": "Chi trả học vấn cho con kể cả khi cha/mẹ gặp rủi ro"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "Huế",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2024-11-20",
+        "NgayKetThuc": "2042-11-20",
+        "TrangThai": "Chờ kích hoạt",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 12000000,
+        "PhuongThucDongPhi": "Ví điện tử",
+        "GhiChu": "Khách hàng đăng ký online, đang chờ xác nhận thanh toán đầu tiên",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH011",
+            "HoTen": "Võ Gia Bảo",
+            "QuanHe": "Con",
+            "NgaySinh": "2020-07-10",
+            "SoDienThoai": null,
+            "CMND_CCCD": null,
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT008",
+            "NgayThanhToan": "2024-11-21",
+            "SoTien": 12000000,
+            "PhuongThuc": "Ví điện tử",
+            "TrangThai": "Đang chờ",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL72345"
+          }
+        ],
+        "BoiThuongs": [],
+        "LichSuTrangThai": [
+          {
+            "TrangThai": "Tạo mới",
+            "Ngay": "2024-11-12"
+          },
+          {
+            "TrangThai": "Chờ kích hoạt",
+            "Ngay": "2024-11-20"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "KH008",
+    "MaKhachHang": "KH004",
+    "HoTen": "Nguyễn Thị Thu Hà",
+    "NgaySinh": "1990-07-22",
+    "GioiTinh": "Nữ",
+    "CMND_CCCD": "145789321",
+    "SoDienThoai": "0908765432",
+    "Email": "nthha@example.com",
+    "DiaChi": "45 Lê Lợi, TP Huế",
+    "NgheNghiep": "Giáo viên",
+    "TinhTrangHonNhan": "Đã kết hôn",
+    "NgayThamGia": "2024-03-05",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD008",
+        "SanPham": {
+          "MaSanPham": "SP008",
+          "TenSanPham": "Đầu Tư An Tâm",
+          "MoTa": "Sản phẩm bảo hiểm liên kết đầu tư giúp khách hàng vừa bảo vệ bản thân, vừa tối ưu hóa lợi nhuận",
+          "SoTienBaoHiem": 800000000,
+          "TyLePhi": 6.2,
+          "ThoiHan": "25 năm",
+          "LoaiSanPham": "Nhân thọ",
+          "DieuKhoan": "Chi trả khi tử vong, thương tật toàn bộ hoặc đáo hạn; linh hoạt đầu tư theo mục tiêu tài chính"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL002",
+          "HoTen": "Trần Anh Khoa",
+          "SoDienThoai": "0913456789",
+          "Email": "takhoa@example.com",
+          "ChiNhanh": "Huế",
+          "NgayTuyenDung": "2022-06-10",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL002"
+        },
+        "NgayBatDau": "2024-03-15",
+        "NgayKetThuc": "2049-03-15",
+        "TrangThai": "Hiệu lực",
+        "KyHanDongPhi": "Hàng quý",
+        "SoTienDongPhi": 10000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "Khách hàng đầu tư trung hạn",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH008",
+            "HoTen": "Lê Văn Trí",
+            "QuanHe": "Chồng",
+            "NgaySinh": "1988-02-18",
+            "SoDienThoai": "0911234567",
+            "CMND_CCCD": "789654321",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT008",
+            "NgayThanhToan": "2024-03-15",
+            "SoTien": 10000000,
+            "PhuongThuc": "Chuyển khoản",
+            "TrangThai": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL12350"
+          }
+        ],
+        "BoiThuongs": [],
+        "LichSuTrangThai": [
+          {
+            "TrangThai": "Tạo mới",
+            "Ngay": "2024-03-05"
+          },
+          {
+            "TrangThai": "Hiệu lực",
+            "Ngay": "2024-03-15"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "KH009",
+    "MaKhachHang": "KH009",
+    "HoTen": "Phạm Văn Dũng",
+    "NgaySinh": "1982-09-14",
+    "GioiTinh": "Nam",
+    "CMND_CCCD": "154879632",
+    "SoDienThoai": "0912456789",
+    "Email": "pvdung@example.com",
+    "DiaChi": "18 Nguyễn Huệ, TP Đà Nẵng",
+    "NgheNghiep": "Kỹ sư cầu đường",
+    "TinhTrangHonNhan": "Đã kết hôn",
+    "NgayThamGia": "2023-12-01",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD009",
+        "SanPham": {
+          "MaSanPham": "SP009",
+          "TenSanPham": "Bảo Vệ Toàn Diện",
+          "MoTa": "Tập trung vào quyền lợi bảo vệ trước bệnh hiểm nghèo, tai nạn và tử vong",
+          "SoTienBaoHiem": 600000000,
+          "TyLePhi": 4.8,
+          "ThoiHan": "20 năm",
+          "LoaiSanPham": "Nhân thọ",
+          "DieuKhoan": "Chi trả khi mắc bệnh hiểm nghèo hoặc tử vong; hỗ trợ viện phí và điều trị"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL003",
+          "HoTen": "Ngô Thị Mai Hương",
+          "SoDienThoai": "0903344556",
+          "Email": "ntmhuong@example.com",
+          "ChiNhanh": "Đà Nẵng",
+          "NgayTuyenDung": "2020-05-20",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL003"
+        },
+        "NgayBatDau": "2023-12-15",
+        "NgayKetThuc": "2043-12-15",
+        "TrangThai": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 12000000,
+        "PhuongThucDongPhi": "Tiền mặt",
+        "GhiChu": "Bảo vệ rủi ro sức khỏe",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH008",
+            "HoTen": "Nguyễn Thị Thanh Thủy",
+            "QuanHe": "Vợ",
+            "NgaySinh": "1985-04-09",
+            "SoDienThoai": "0905566778",
+            "CMND_CCCD": "987321456",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT009",
+            "NgayThanhToan": "2023-12-15",
+            "SoTien": 12000000,
+            "PhuongThuc": "Tiền mặt",
+            "TrangThai": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL12351"
+          }
+        ],
+        "BoiThuongs": [],
+        "LichSuTrangThai": [
+          {
+            "TrangThai": "Tạo mới",
+            "Ngay": "2023-12-01"
+          },
+          {
+            "TrangThai": "Hiệu lực",
+            "Ngay": "2023-12-15"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "KH010",
+    "MaKhachHang": "KH010",
+    "HoTen": "Lê Hữu Trí",
+    "NgaySinh": "1993-11-11",
+    "GioiTinh": "Nam",
+    "CMND_CCCD": "177654398",
+    "SoDienThoai": "0932123456",
+    "Email": "lhtri@example.com",
+    "DiaChi": "55 Trần Phú, TP Hồ Chí Minh",
+    "NgheNghiep": "Nhân viên IT",
+    "TinhTrangHonNhan": "Độc thân",
+    "NgayThamGia": "2024-08-20",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD010",
+        "SanPham": {
+          "MaSanPham": "SP010",
+          "TenSanPham": "Hành Trình Hạnh Phúc",
+          "MoTa": "Gói bảo hiểm nhân thọ dài hạn giúp khách hàng vững vàng tài chính cho mọi giai đoạn cuộc sống",
+          "SoTienBaoHiem": 700000000,
+          "TyLePhi": 5,
+          "ThoiHan": "30 năm",
+          "LoaiSanPham": "Nhân thọ",
+          "DieuKhoan": "Chi trả khi tử vong hoặc đáo hạn; thưởng duy trì hợp đồng hằng năm"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL004",
+          "HoTen": "Đặng Quốc Huy",
+          "SoDienThoai": "0906677889",
+          "Email": "dqhuy@example.com",
+          "ChiNhanh": "TP Hồ Chí Minh",
+          "NgayTuyenDung": "2023-01-10",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL004"
+        },
+        "NgayBatDau": "2024-09-01",
+        "NgayKetThuc": "2054-09-01",
+        "TrangThai": "Hiệu lực",
+        "KyHanDongPhi": "Hàng tháng",
+        "SoTienDongPhi": 1500000,
+        "PhuongThucDongPhi": "Trực tuyến",
+        "GhiChu": "Hợp đồng nhân thọ dài hạn",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH010",
+            "HoTen": "Lê Thị Ngọc Linh",
+            "QuanHe": "Mẹ",
+            "NgaySinh": "1963-05-20",
+            "SoDienThoai": "0912009988",
+            "CMND_CCCD": "456987123",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT010",
+            "NgayThanhToan": "2024-09-01",
+            "SoTien": 1500000,
+            "PhuongThuc": "Trực tuyến",
+            "TrangThai": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL12352"
+          }
+        ],
+        "BoiThuongs": [],
+        "LichSuTrangThai": [
+          {
+            "TrangThai": "Tạo mới",
+            "Ngay": "2024-08-20"
+          },
+          {
+            "TrangThai": "Hiệu lực",
+            "Ngay": "2024-09-01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "KH011",
+    "HoTen": "Lê Thị Hồng",
+    "NgaySinh": "1973-09-20",
+    "GioiTinh": "Nữ",
+    "CMND_CCCD": "225109105",
+    "SoDienThoai": "0984012089",
+    "Email": "user1@example.com",
+    "DiaChi": "255 Lê Lợi, Hà Nội",
+    "NgheNghiep": "Nhân viên văn phòng",
+    "TinhTrangHonNhan": "Độc thân",
+    "NgayThamGia": "2023-12-23",
+    "TrangThai": "Tạm dừng",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD011",
+        "SanPham": {
+          "MaSanPham": "SP003"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "Hà Nội",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2023-12-23",
+        "NgayKetThuc": "2043-12-31",
+        "TrangThaiHopDong": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 15000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH011",
+            "HoTen": "Phan Anh Khoa",
+            "QuanHe": "Anh",
+            "NgaySinh": "2005-08-24",
+            "SoDienThoai": "0996076023",
+            "CMND_CCCD": "312549690",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT011",
+            "NgayThanhToan": "2023-12-23",
+            "SoTien": 10000000,
+            "PhuongThucThanhToan": "Chuyển khoản",
+            "TrangThaiThanhToan": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL26961"
+          }
+        ],
+        "BoiThuongs": []
+      }
+    ]
+  },
+  {
+    "_id": "KH012",
+    "HoTen": "Vũ Thị Lan",
+    "NgaySinh": "1977-10-06",
+    "GioiTinh": "Nữ",
+    "CMND_CCCD": "870666545",
+    "SoDienThoai": "0954917705",
+    "Email": "user2@example.com",
+    "DiaChi": "869 Nguyễn Trãi, Huế",
+    "NgheNghiep": "Công nhân",
+    "TinhTrangHonNhan": "Đã kết hôn",
+    "NgayThamGia": "2023-02-12",
+    "TrangThai": "Tạm dừng",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD012",
+        "SanPham": {
+          "MaSanPham": "SP001"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "Hà Nội",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2023-02-12",
+        "NgayKetThuc": "2043-12-31",
+        "TrangThaiHopDong": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 10000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH012",
+            "HoTen": "Trần Hữu Nghĩa",
+            "QuanHe": "Anh",
+            "NgaySinh": "2000-08-01",
+            "SoDienThoai": "0927274518",
+            "CMND_CCCD": "313194822",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT012",
+            "NgayThanhToan": "2023-02-12",
+            "SoTien": 20000000,
+            "PhuongThucThanhToan": "Chuyển khoản",
+            "TrangThaiThanhToan": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL22644"
+          }
+        ],
+        "BoiThuongs": []
+      }
+    ]
+  },
+  {
+    "_id": "KH013",
+    "HoTen": "Hoàng Minh Phương",
+    "NgaySinh": "1976-08-24",
+    "GioiTinh": "Nữ",
+    "CMND_CCCD": "570469682",
+    "SoDienThoai": "0933579229",
+    "Email": "user3@example.com",
+    "DiaChi": "915 Nguyễn Trãi, Cần Thơ",
+    "NgheNghiep": "Công nhân",
+    "TinhTrangHonNhan": "Đã kết hôn",
+    "NgayThamGia": "2023-07-04",
+    "TrangThai": "Đã hủy",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD013",
+        "SanPham": {
+          "MaSanPham": "SP002"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "Hà Nội",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2023-07-04",
+        "NgayKetThuc": "2043-12-31",
+        "TrangThaiHopDong": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 20000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH013",
+            "HoTen": "Trần Hữu Nghĩa",
+            "QuanHe": "Vợ",
+            "NgaySinh": "2003-03-30",
+            "SoDienThoai": "0972740919",
+            "CMND_CCCD": "682588757",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT013",
+            "NgayThanhToan": "2023-07-04",
+            "SoTien": 20000000,
+            "PhuongThucThanhToan": "Chuyển khoản",
+            "TrangThaiThanhToan": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL40208"
+          }
+        ],
+        "BoiThuongs": []
+      }
+    ]
+  },
+  {
+    "_id": "KH014",
+    "HoTen": "Hoàng Minh Phương",
+    "NgaySinh": "1994-12-23",
+    "GioiTinh": "Nữ",
+    "CMND_CCCD": "502348769",
+    "SoDienThoai": "0974216955",
+    "Email": "user4@example.com",
+    "DiaChi": "805 Nguyễn Trãi, Lâm Đồng",
+    "NgheNghiep": "Nhân viên văn phòng",
+    "TinhTrangHonNhan": "Độc thân",
+    "NgayThamGia": "2023-11-27",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD014",
+        "SanPham": {
+          "MaSanPham": "SP006"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL002",
+          "HoTen": "Nguyễn Thị Kim Dung",
+          "SoDienThoai": "0934567890",
+          "Email": "kimdung@baohiem.vn",
+          "ChiNhanh": "TP.HCM",
+          "NgayTuyenDung": "2020-03-10",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL002"
+        },
+        "NgayBatDau": "2023-11-27",
+        "NgayKetThuc": "2043-12-31",
+        "TrangThaiHopDong": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 15000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH014",
+            "HoTen": "Lê Minh Tâm",
+            "QuanHe": "Vợ",
+            "NgaySinh": "1986-04-03",
+            "SoDienThoai": "0922939633",
+            "CMND_CCCD": "309063235",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT014",
+            "NgayThanhToan": "2023-11-27",
+            "SoTien": 20000000,
+            "PhuongThucThanhToan": "Chuyển khoản",
+            "TrangThaiThanhToan": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL33921"
+          }
+        ],
+        "BoiThuongs": []
+      }
+    ]
+  },
+  {
+    "_id": "KH015",
+    "HoTen": "Đỗ Minh Tuấn",
+    "NgaySinh": "1980-08-02",
+    "GioiTinh": "Nam",
+    "CMND_CCCD": "626623355",
+    "SoDienThoai": "0943968017",
+    "Email": "user5@example.com",
+    "DiaChi": "25 Lý Thường Kiệt, Hải Phòng",
+    "NgheNghiep": "Nhân viên văn phòng",
+    "TinhTrangHonNhan": "Ly hôn",
+    "NgayThamGia": "2023-10-01",
+    "TrangThai": "Đã hủy",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD015",
+        "SanPham": {
+          "MaSanPham": "SP003"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "Hà Nội",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2023-10-01",
+        "NgayKetThuc": "2043-12-31",
+        "TrangThaiHopDong": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 15000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH015",
+            "HoTen": "Trần Hữu Nghĩa",
+            "QuanHe": "Vợ",
+            "NgaySinh": "1982-12-04",
+            "SoDienThoai": "0997147559",
+            "CMND_CCCD": "328873641",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT015",
+            "NgayThanhToan": "2023-10-01",
+            "SoTien": 10000000,
+            "PhuongThucThanhToan": "Chuyển khoản",
+            "TrangThaiThanhToan": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL45778"
+          }
+        ],
+        "BoiThuongs": []
+      }
+    ]
+  },
+  {
+    "_id": "KH016",
+    "HoTen": "Hoàng Minh Phương",
+    "NgaySinh": "1970-08-28",
+    "GioiTinh": "Nữ",
+    "CMND_CCCD": "771638097",
+    "SoDienThoai": "0910753491",
+    "Email": "user6@example.com",
+    "DiaChi": "76 Lê Lợi, Nghệ An",
+    "NgheNghiep": "Kỹ sư",
+    "TinhTrangHonNhan": "Ly hôn",
+    "NgayThamGia": "2023-10-18",
+    "TrangThai": "Đang tham gia",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD016",
+        "SanPham": {
+          "MaSanPham": "SP006"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL001",
+          "HoTen": "Phan Bình Minh",
+          "SoDienThoai": "0912345678",
+          "Email": "pbm@example.com",
+          "ChiNhanh": "Hà Nội",
+          "NgayTuyenDung": "2021-07-15",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL001"
+        },
+        "NgayBatDau": "2023-10-18",
+        "NgayKetThuc": "2043-12-31",
+        "TrangThaiHopDong": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 15000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH016",
+            "HoTen": "Trần Hữu Nghĩa",
+            "QuanHe": "Anh",
+            "NgaySinh": "1999-02-21",
+            "SoDienThoai": "0980900204",
+            "CMND_CCCD": "147941030",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT016",
+            "NgayThanhToan": "2023-10-18",
+            "SoTien": 20000000,
+            "PhuongThucThanhToan": "Chuyển khoản",
+            "TrangThaiThanhToan": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL54545"
+          }
+        ],
+        "BoiThuongs": []
+      }
+    ]
+  },
+  {
+    "_id": "KH017",
+    "HoTen": "Lê Thị Hồng",
+    "NgaySinh": "1993-07-30",
+    "GioiTinh": "Nữ",
+    "CMND_CCCD": "235064874",
+    "SoDienThoai": "0929248509",
+    "Email": "user7@example.com",
+    "DiaChi": "952 Lê Lợi, Bắc Ninh",
+    "NgheNghiep": "Nhân viên văn phòng",
+    "TinhTrangHonNhan": "Đã kết hôn",
+    "NgayThamGia": "2023-02-20",
+    "TrangThai": "Đã hủy",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD017",
+        "SanPham": {
+          "MaSanPham": "SP002"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL002",
+          "HoTen": "Nguyễn Thị Kim Dung",
+          "SoDienThoai": "0934567890",
+          "Email": "kimdung@baohiem.vn",
+          "ChiNhanh": "TP.HCM",
+          "NgayTuyenDung": "2020-03-10",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL002"
+        },
+        "NgayBatDau": "2023-02-20",
+        "NgayKetThuc": "2043-12-31",
+        "TrangThaiHopDong": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 15000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH017",
+            "HoTen": "Phan Anh Khoa",
+            "QuanHe": "Chồng",
+            "NgaySinh": "1995-11-20",
+            "SoDienThoai": "0975575988",
+            "CMND_CCCD": "749275622",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT017",
+            "NgayThanhToan": "2023-02-20",
+            "SoTien": 10000000,
+            "PhuongThucThanhToan": "Chuyển khoản",
+            "TrangThaiThanhToan": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL79585"
+          }
+        ],
+        "BoiThuongs": []
+      }
+    ]
+  },
+  {
+    "_id": "KH018",
+    "HoTen": "Nguyễn Văn Nam",
+    "NgaySinh": "1971-06-24",
+    "GioiTinh": "Nam",
+    "CMND_CCCD": "759589869",
+    "SoDienThoai": "0925706135",
+    "Email": "user8@example.com",
+    "DiaChi": "911 Nguyễn Trãi, Huế",
+    "NgheNghiep": "Lập trình viên",
+    "TinhTrangHonNhan": "Ly hôn",
+    "NgayThamGia": "2023-07-08",
+    "TrangThai": "Tạm dừng",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD018",
+        "SanPham": {
+          "MaSanPham": "SP003"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL002",
+          "HoTen": "Nguyễn Thị Kim Dung",
+          "SoDienThoai": "0934567890",
+          "Email": "kimdung@baohiem.vn",
+          "ChiNhanh": "TP.HCM",
+          "NgayTuyenDung": "2020-03-10",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL002"
+        },
+        "NgayBatDau": "2023-07-08",
+        "NgayKetThuc": "2043-12-31",
+        "TrangThaiHopDong": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 15000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH018",
+            "HoTen": "Phan Anh Khoa",
+            "QuanHe": "Chồng",
+            "NgaySinh": "1994-12-23",
+            "SoDienThoai": "0966390191",
+            "CMND_CCCD": "971635372",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT018",
+            "NgayThanhToan": "2023-07-08",
+            "SoTien": 15000000,
+            "PhuongThucThanhToan": "Chuyển khoản",
+            "TrangThaiThanhToan": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL37546"
+          }
+        ],
+        "BoiThuongs": []
+      }
+    ]
+  },
+  {
+    "_id": "KH019",
+    "HoTen": "Phan Thị Hạnh",
+    "NgaySinh": "1993-07-26",
+    "GioiTinh": "Nữ",
+    "CMND_CCCD": "213831692",
+    "SoDienThoai": "0947490655",
+    "Email": "user9@example.com",
+    "DiaChi": "272 Lý Thường Kiệt, Huế",
+    "NgheNghiep": "Kinh doanh",
+    "TinhTrangHonNhan": "Ly hôn",
+    "NgayThamGia": "2023-07-05",
+    "TrangThai": "Tạm dừng",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD019",
+        "SanPham": {
+          "MaSanPham": "SP006"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL002",
+          "HoTen": "Nguyễn Thị Kim Dung",
+          "SoDienThoai": "0934567890",
+          "Email": "kimdung@baohiem.vn",
+          "ChiNhanh": "TP.HCM",
+          "NgayTuyenDung": "2020-03-10",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL002"
+        },
+        "NgayBatDau": "2023-07-05",
+        "NgayKetThuc": "2043-12-31",
+        "TrangThaiHopDong": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 15000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH019",
+            "HoTen": "Phan Anh Khoa",
+            "QuanHe": "Em",
+            "NgaySinh": "1977-08-23",
+            "SoDienThoai": "0947945136",
+            "CMND_CCCD": "330085221",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT019",
+            "NgayThanhToan": "2023-07-05",
+            "SoTien": 10000000,
+            "PhuongThucThanhToan": "Chuyển khoản",
+            "TrangThaiThanhToan": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL40763"
+          }
+        ],
+        "BoiThuongs": []
+      }
+    ]
+  },
+  {
+    "_id": "KH020",
+    "HoTen": "Phan Thị Hạnh",
+    "NgaySinh": "1993-01-29",
+    "GioiTinh": "Nữ",
+    "CMND_CCCD": "665057703",
+    "SoDienThoai": "0921859719",
+    "Email": "user10@example.com",
+    "DiaChi": "22 Nguyễn Trãi, Bình Dương",
+    "NgheNghiep": "Nhân viên văn phòng",
+    "TinhTrangHonNhan": "Ly hôn",
+    "NgayThamGia": "2023-12-20",
+    "TrangThai": "Đã hủy",
+    "HopDongs": [
+      {
+        "MaHopDong": "HD020",
+        "SanPham": {
+          "MaSanPham": "SP006"
+        },
+        "DaiLy": {
+          "MaDaiLy": "DL002",
+          "HoTen": "Nguyễn Thị Kim Dung",
+          "SoDienThoai": "0934567890",
+          "Email": "kimdung@baohiem.vn",
+          "ChiNhanh": "TP.HCM",
+          "NgayTuyenDung": "2020-03-10",
+          "TrangThaiLamViec": "Đang làm việc",
+          "MaQuanLy": "QL002"
+        },
+        "NgayBatDau": "2023-12-20",
+        "NgayKetThuc": "2043-12-31",
+        "TrangThaiHopDong": "Hiệu lực",
+        "KyHanDongPhi": "Hàng năm",
+        "SoTienDongPhi": 15000000,
+        "PhuongThucDongPhi": "Chuyển khoản",
+        "GhiChu": "",
+        "NguoiThuHuong": [
+          {
+            "MaThuHuong": "TH020",
+            "HoTen": "Trần Hữu Nghĩa",
+            "QuanHe": "Vợ",
+            "NgaySinh": "1976-05-05",
+            "SoDienThoai": "0919364265",
+            "CMND_CCCD": "402313458",
+            "TyLeHuong": 100
+          }
+        ],
+        "ThanhToans": [
+          {
+            "MaThanhToan": "TT020",
+            "NgayThanhToan": "2023-12-20",
+            "SoTien": 10000000,
+            "PhuongThucThanhToan": "Chuyển khoản",
+            "TrangThaiThanhToan": "Đã thanh toán",
+            "KyThanhToan": "Kỳ 1",
+            "SoBienLai": "BL19083"
+          }
+        ],
+        "BoiThuongs": []
+      }
+    ]
+  }
+]
